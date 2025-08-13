@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stroke Detection Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Stroke Detection Dashboard</h1>
+
+    <h2>📸 Live Webcam Detection</h2>
+    <img src="{{ url_for('video_feed') }}" width="640" height="480">
+
+    <h2>🖼 Upload Image Detection</h2>
+    <form id="uploadForm" enctype="multipart/form-data" method="POST" action="/predict_image">
+        <input type="file" name="file" accept="image/*" required>
+        <button type="submit">Upload & Detect</button>
+    </form>
+</body>
+</html>
